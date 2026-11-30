@@ -4,5 +4,5 @@
 
   ## Notlar
 
-  | Tarih | Konu | Not dosyası |
-  |...|...|...|
+  | 30.11.2026 | Öğrendiklerim | [liste-notu/README.md](liste-notu/README.md)|
+  
