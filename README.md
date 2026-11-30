@@ -4,5 +4,5 @@
 
   ## Notlar
 
-  | 30.11.2026 | Öğrendiklerim | [liste-notu/README.md](liste-notu/README.md)|
+  | 30.11.2026 | Öğrendiklerim | [https://github.com/ebrartunay-bit/ogrenme-gunlugu/edit/liste-notu/README.md](https://github.com/ebrartunay-bit/ogrenme-gunlugu/edit/liste-notu/README.md)|
   
