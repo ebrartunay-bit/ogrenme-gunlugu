@@ -4,5 +4,5 @@
 
   ## Notlar
 
-  | Tarih | Konu | Not dosyası |
-  |...|...|...|
+  | 30.11.2026 | Öğrendiğim Konular | [github.com/ebrartunay-bit/ogreme-gunlugu/edit/liste-notu/README.md]( github.com/ebrartunay-bit/ogreme-gunlugu/edit/liste-notu/README.md)|
+  
