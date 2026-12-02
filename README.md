@@ -6,5 +6,5 @@
   
   liste-notu
   
-  | 30.11.2026 | Öğrendiklerim | [https://github.com/ebrartunay-bit/ogrenme-gunlugu/blob/main/README.md](http://github.com/ebrartunay-bit/ogrenme-gunlugu/blob/main/README.md)|
+  | 30.11.2026 | Öğrendiklerim | [https://github.com/ebrartunay-bit/ogrenme-gunlugu/blob/listeler/liste.md](http://github.com/ebrartunay-bit/ogrenme-gunlugu/blob/listeler/liste.md)|
   
