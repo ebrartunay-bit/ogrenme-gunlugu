@@ -3,10 +3,10 @@
 ## Nerede Karşılaştım?
 Yeni öğrendiğim konuları bir yerde toplamak istediğim ve en mantıklı tercihi burada bularken karşılaştım.
 
-## Ne Öğrendim
+## Ne Öğrendim?
 Öğrendiklerimi depolamamın kolay olduğu ve düzenli depolama ile daha az zaman harcayarak daha çok verim aldım.
 
-## Örneğin:
+## Örnek
 
 *somut bir kod örneği*
 
